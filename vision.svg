@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="268" viewBox="0 0 960 268" role="img" aria-labelledby="title desc">
+  <title id="title">Hello, vision.</title>
+  <desc id="desc">A pixel-art orange inside an object detection box. An illustration for a computer vision notebook.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".35">
+      <stop stop-color="#10152c"/><stop offset=".65" stop-color="#1a1c40"/><stop offset="1" stop-color="#28214a"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#7565ca" stop-opacity=".46"/><stop offset="1" stop-color="#6355a6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#b4aafe" stroke-opacity=".19" fill="none"/>
+      <circle r="1.35" fill="#b4aafe" opacity=".55"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="#181837" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <mask id="mesh" maskUnits="userSpaceOnUse" x="0" y="0" width="960" height="268"><path fill="url(#fade)" d="M430 0H960V268H430Z"/></mask>
+    <clipPath id="edge"><rect width="960" height="268" rx="21"/></clipPath>
+    <path id="glint" d="M-3-12H3V-4H6V-3H12V3H5V5H3V12H-3V5H-5V3H-12V-3H-6V-4H-3Z"/>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="960" height="268" fill="url(#sky)"/>
+    <ellipse cx="758" cy="130" rx="263" ry="221" fill="url(#halo)"/>
+    <rect width="960" height="268" mask="url(#mesh)" fill="url(#grid)"/>
+    <g stroke="#84efd3" stroke-width="2.7" fill="none" stroke-linecap="round">
+      <path d="M54 51V44H61M73 44H80V51M80 63V70H73M61 70H54V63"/>
+      <circle cx="67" cy="57" r="5"/>
+    </g>
+    <text x="95" y="64" font-family="Consolas, 'Liberation Mono', monospace" font-size="21" fill="#adeeda" letter-spacing="1">@master1145141919</text>
+    <text x="49" y="158" font-family="Arial, 'Liberation Sans', sans-serif" font-size="78" font-weight="bold" letter-spacing="-3" fill="#f9f8ff">Hello,<tspan x="272" fill="#b6adff">vision</tspan><tspan fill="#ffad4c">.</tspan></text>
+    <text x="54" y="214" font-family="Consolas, 'Liberation Mono', monospace" font-size="22" fill="#d1d4ed">C / C++&#160; · &#160;Python&#160; · &#160;OpenCV&#160; · &#160;YOLO</text>
+    <g stroke="#c8beff" fill="none" opacity=".5">
+      <path d="M567 151H924M751 18V250" stroke-dasharray="3 8"/>
+      <circle cx="751" cy="151" r="112" stroke-dasharray="1 7" stroke-width="2"/>
+      <path d="M584 40H570V54M570 212V226H584M911 40H925V54M925 212V226H911" stroke-width="2"/>
+    </g>
+    <g fill="#ddd7ff">
+      <use href="#glint" transform="translate(605 101) scale(.65)"/>
+      <use href="#glint" transform="translate(890 172) scale(.82)" fill="#ffe2a0"/>
+      <use href="#glint" transform="translate(867 54) scale(.45)"/>
+      <path d="M625 187h5v5h-5zM887 105h4v4h-4zM589 143h4v4h-4z"/>
+    </g>
+    <!-- The outline and highlights share a six-pixel grid. -->
+    <g transform="translate(679 88) scale(6)" shape-rendering="crispEdges">
+      <path fill="#f37c31" d="M7 0H17V1H20V2H21V3H22V5H23V7H24V15H23V17H22V19H20V20H18V21H15V22H9V21H6V20H4V19H2V17H1V15H0V7H1V5H2V3H3V2H4V1H7Z"/>
+      <path fill="#ff9f34" d="M7 0H17V1H19V2H20V4H21V7H22V12H21V14H20V16H18V17H16V18H12V19H7V18H4V17H2V15H1V13H0V7H1V5H2V3H3V2H4V1H7Z"/>
+      <path fill="#ffc453" d="M7 0H11V1H8V2H6V3H4V5H3V7H2V11H1V14H0V7H1V5H2V3H3V2H4V1H7Z"/>
+      <path fill="#dc522c" d="M23 10H24V15H23V17H22V19H20V20H18V21H15V22H9V21H6V20H4V19H3V18H6V19H10V20H15V19H18V18H20V17H21V15H22V13H23Z"/>
+      <path fill="#ffde82" d="M4 5H5V4H7V3H9V5H7V6H6V8H4ZM3 9H5V11H3Z"/>
+      <path fill="#fff3bb" d="M5 5H7V6H6V7H5ZM7 4H8V5H7Z"/>
+      <path fill="#e67529" d="M13 16h1v1h-1zM16 15h1v1h-1zM18 12h1v1h-1zM15 13h1v1h-1zM7 15h1v1H7zM5 13h1v1H5zM19 6h1v1h-1z"/>
+      <path fill="#ffca4f" d="M8 8h1v1H8zM11 12h1v1h-1zM17 7h1v1h-1zM6 12h1v1H6z"/>
+      <path fill="#ce5326" d="M9 1H15V2H13V3H11V2H9Z"/>
+      <path fill="#78cc86" d="M11 2V-3H10V-5H11V-4H12V-2H13V-1H15V0H13V2Z"/>
+      <path fill="#45ac77" d="M12 0V-3H14V-5H16V-6H19V-7H24V-4H23V-2H21V-1H19V0Z"/>
+      <path fill="#89df89" d="M12-1V-3H14V-5H16V-6H19V-7H24V-6H22V-5H19V-4H17V-3H15V-2H14V-1Z"/>
+      <path fill="#ccf49c" d="M16-5H19V-6H22V-5H19V-4H16Z"/>
+    </g>
+    <g fill="none" stroke="#7cf7d3">
+      <rect x="666" y="76" width="170" height="156" stroke-width="1.5" opacity=".68"/>
+      <path stroke-width="4" d="M666 94V76H684M818 76H836V94M836 214V232H818M684 232H666V214"/>
+    </g>
+    <rect x="664" y="44" width="72" height="28" rx="5" fill="#88f3d8"/>
+    <text x="700" y="63.5" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" font-weight="bold" font-size="17" fill="#122442">orange</text>
+  </g>
+</svg>
